@@ -1,0 +1,9 @@
+﻿*.log
+__pycache__/
+*.pyc
+.tunnel_url
+cloudflared/cloudflared.exe
+*.exe
+apk-template/build/
+
+install/*.apk

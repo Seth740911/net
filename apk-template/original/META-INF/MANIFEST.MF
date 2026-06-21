@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Created-By: 21.0.11 (Microsoft)
+
+Name: AndroidManifest.xml
+SHA-256-Digest: XvlTfF3LafNTvh9WbTSaspJ5DKvv14l3brKRhgVZy8g=
+
+Name: resources.arsc
+SHA-256-Digest: gIvCsZ9E2Ql4uwH/hVLPK1uT2P7C9Je5udFrVMp+CNs=
+
+Name: classes.dex
+SHA-256-Digest: HRY5W8dTc8WxydW/I1pE8KKlBUOoptdbwvfgnf1g0cI=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: 9cnyINr5Z5IJnjII3n4rSsATrekDaoEhR+l3Dl7klto=
+

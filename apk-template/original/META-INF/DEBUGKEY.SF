@@ -1,0 +1,18 @@
+Signature-Version: 1.0
+Created-By: 21.0.11 (Microsoft)
+SHA-256-Digest-Manifest: CGMOHkKyePAn3SHBRR5ugI/+lxc1ulTJKYXVj2doG8A=
+SHA-256-Digest-Manifest-Main-Attributes: ZFXKoDS6tPhu8tHlm4RVfphb645eomP
+ DzzkKEclYKY4=
+
+Name: AndroidManifest.xml
+SHA-256-Digest: JBzTkK4G87yP38O2Q3E5VsSa7UUroW3VPQWNvqxyQw0=
+
+Name: resources.arsc
+SHA-256-Digest: 3M8L9ywwqcJpsxF2cnUJ9CbvZ88929qQBFu2lcnhvXA=
+
+Name: classes.dex
+SHA-256-Digest: rqewekpjel9ATtSTePrKuA446zJefJ/aQvUo7GXeo8c=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: 0otlfA79d66rKdcYchqvmjcfZkXe5ZplHO9chZ8kVus=
+
